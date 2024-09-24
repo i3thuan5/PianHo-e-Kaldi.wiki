@@ -2,6 +2,9 @@
     ERROR: FstHeader::Read: Bad FST header: fstproject --project_output=true data/hethong/lang/G.fst |. Magic number not matched. Got: 0
     ERROR (lattice-lmrescore[5.5.0~1-d9ab]:ReadFstKaldi():kaldi-fst-io.cc:35) Reading FST: error reading FST header from 'fstproject --project_output=true data/hethong/lang/G.fst |'
 
+有issue: https://github.com/kaldi-asr/kaldi/issues/4565
+
+先用更新前ê 6f6139300b448e9ffc5abb04f2028928404be55c
 
 ```
 commit 5ccce55e04a59f0e5d0e400ef31f008e5940fa07
