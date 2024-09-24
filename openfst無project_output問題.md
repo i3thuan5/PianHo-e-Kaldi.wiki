@@ -4,7 +4,7 @@
 
 有issue: https://github.com/kaldi-asr/kaldi/issues/4565
 
-先用更新前ê 6f6139300b448e9ffc5abb04f2028928404be55c
+先用更新前ê 6f6139300b448e9ffc5abb04f2028928404be55c(2021-before-openfst-1.7.6)
 
 ```
 commit 5ccce55e04a59f0e5d0e400ef31f008e5940fa07
